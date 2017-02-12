@@ -1,8 +1,8 @@
 ---
-Title: "correlation_heatmap"
-author: "Richard Green"
-date: "February 11, 2017"
-output: html_document
+### Title: "correlation_heatmap"
+### author: "Richard Green"
+### date: "February 11, 2017"
+### output: html_document
 ---
 This is a data report outlining the a pearson correlation analysis of viral qpcr and clinical score data in the CC lines.
 
