@@ -5,7 +5,9 @@
 ###  output: html_document
 ---
 
-The data report below outlines the statistical tests of significance with viral load data from the heterozygous CC lines (F/N + N/F) and the null lines (N/N).
+The data report below outlines the statistical tests of significance with viral load data from the heterozygous CC lines (F/N + N/F) and the null lines (N/N). Executed code can be found here:
+https://github.com/greener98103/oas1b/blob/master/Statistical.Analyisis.of.viral.load.data.pdf
+
 ```{r}
 
 # load dplyr for data transformations
