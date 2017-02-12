@@ -1,5 +1,5 @@
   ---
-title: "Transcriptional analysis or CC RIX infected with WNV at Day 2, 4, 7 ,12 post infection"
+## title: "Transcriptional analysis or CC RIX infected with WNV at Day 2, 4, 7 ,12 post infection"
 author: "Richard Green"
 date: "December 10, 2016"
 ---
