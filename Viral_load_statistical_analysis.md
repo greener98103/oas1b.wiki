@@ -5,7 +5,7 @@ date: "February 11, 2017"
 output: html_document
 ---
 
-The data report below outlines the statistical tests of significance with viral load data from the heterozygous CC lines (F/N + N/f) and the null lines (N/N).
+The data report below outlines the statistical tests of significance with viral load data from the heterozygous CC lines (F/N + N/F) and the null lines (N/N).
 ```{r}
 
 # load dplyr fro data transformations
