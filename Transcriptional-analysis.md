@@ -4,7 +4,12 @@
 ### date: "December 10, 2016"
 ### output: html_document
 ---
-This is a data report on the linear modeling analysis using affymetrix microarrays from RNA isolated from spleen tissue in CC mice at days 2, 4, 7 ,12 post WNV infection. MOre information on linear modeling analysis in R using microarray data can be found here: 
+This is a data report on the linear modeling analysis using affymetrix microarrays from RNA isolated from spleen tissue in CC mice at days 2, 4, 7 ,12 post WNV infection. 
+Executed code can be found here:
+
+https://github.com/greener98103/oas1b/blob/master/oas1b_transcriptional_analysis.pdf
+
+More information on linear modeling analysis in R using microarray data can be found here: 
 
 http://www.bioconductor.org/packages/devel/bioc/vignettes/limma/inst/doc/usersguide.pdf
 
