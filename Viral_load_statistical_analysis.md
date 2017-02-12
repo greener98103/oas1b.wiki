@@ -1,5 +1,5 @@
 ---
-###  title: "Statistical Analysis for viral load data"
+###  Title: "Statistical Analysis for viral load data"
 ### author: "Richard Green"
 ###  date: "February 11, 2017"
 ###  output: html_document
