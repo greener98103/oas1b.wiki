@@ -23,12 +23,12 @@ sessionInfo()
 
 set.seed(123)
 
-oas1b_corr_plot <- read.csv(file="C:\\gale_lab\\oas1b_manuscript\\revisions\\qPCR_and_outcome3.csv", header=T)
+oas1b_corr_plot <- read.csv(file="C:\\gale_lab\\oas1b_manuscript\\revisions\\qPCR_and_outcomes.csv", header=T)
 
-
+#transponse values 
 m <- melt(cor(oas1b_corr_plot[,c(5:11)], use="pairwise.complete.obs"))
 
-
+# create a correlation plot image uusing ggplot2
 p <- ggplot(data=m, aes(x=Var1, y=Var2, fill=value)) + geom_tile() + theme(text = element_text(size=20),
 axis.text.x = element_text(angle=90, hjust=1))
 
