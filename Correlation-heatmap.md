@@ -5,8 +5,12 @@
 ### output: html_document
 ---
 This is a data report outlining the a pearson correlation analysis of viral qpcr and clinical score data in the CC lines.
-Executed code can be found here:
+Executed code and figure can be found here:
 https://github.com/greener98103/oas1b/blob/master/correlation_analysis_heatmap.pdf
+
+Raw data used can be found here:
+
+https://github.com/greener98103/oas1b/blob/master/qPCR_and_outcomes.csv
 
 
 This analysis is based off code documented here:
