@@ -5,6 +5,10 @@
 ### output: html_document
 ---
 This is a data report on the linear modeling analysis using affymetrix microarrays from RNA isolated from spleen tissue in CC mice at days 2, 4, 7 ,12 post WNV infection. 
+
+The list of deferentially expressed genes can be found here:
+
+
 Executed code can be found here:
 
 https://github.com/greener98103/oas1b/blob/master/oas1b_transcriptional_analysis.pdf
