@@ -8,6 +8,8 @@ This is a data report on the linear modeling analysis using affymetrix microarra
 
 The list of deferentially expressed genes can be found here:
 
+http://128.208.120.5/oas1b/DE_oas1b_MA.csv
+
 
 Executed code can be found here:
 
