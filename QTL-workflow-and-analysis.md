@@ -1,3 +1,6 @@
+Information about the QTL workflow can be found here:
+https://github.com/biodev/SIG/blob/master/SIG_QTL_Mapping_Workflow.ipynb
+
 The R script used to perform the QTL analysis can be found here:
 https://github.com/greener98103/oas1b/blob/master/SIG_QTL_Mapping_Workflow_D12_Weight_Gale.r
 
