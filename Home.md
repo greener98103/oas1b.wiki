@@ -1,1 +1,2 @@
-Welcome to the oas1b wiki!
+Welcome to the wiki for the manuscript "Oas1b-dependent Immune Transcriptional Profiles of West Nile Virus Infection in the Collaborative Cross". This wiki provides supporting information on an oas1b/west nile virus (WNV) in the collaborative cross (CC). To the right is a table of contents outlining code, data, analysis, and other supporting information. If there are any issues accessing the site or questions please don't hesitate to contact me directly:
+ greener at uw dot edu
