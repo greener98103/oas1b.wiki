@@ -6,7 +6,7 @@
 ---
 This is a data report outlining the a pearson correlation analysis of viral qpcr and clinical score data in the CC lines.
 Executed code and figure can be found here:
-https://github.com/greener98103/oas1b/blob/master/correlation_analysis_heatmap.pdf
+http://128.208.120.5/oas1b/correlation_analysis_heatmap.html
 
 Raw data used can be found here:
 
