@@ -13,7 +13,7 @@ http://128.208.120.5/oas1b/DE_oas1b_MA.csv
 
 Executed code can be found here:
 
-https://github.com/greener98103/oas1b/blob/master/oas1b_transcriptional_analysis.pdf
+http://128.208.120.5/oas1b/oas1b_transcriptional_analysis.html
 
 More information on linear modeling analysis in R using microarray data can be found here: 
 
