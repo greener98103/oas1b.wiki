@@ -29,7 +29,10 @@ sessionInfo()
 ```{r}
 library(limma)
 
-# load normalized expression matrix
+# load normalized expression matrix and target file
+
+# https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE91003
+
 norm_matrix <- read.csv(file="C:\\gale_lab\\oas1b_manuscript\\norm_matrix_geo.csv", row.names=1, header=T)
 
 # load target file
@@ -92,8 +95,6 @@ fit2 <- eBayes(fit2)
 results <- decideTests(fit2, lfc=(.58), method="separate", adjust.method="BH", p.value=0.05);
 
 # write DE results to a file 
-
-#write.csv(row.names(exp_norm_annotation_sub), file="C:\\Temp\\oas1b_GENEIDs2.csv")
 
 
 write.fit(fit2, file="C:\\gale_lab\\oas1b_manuscript\\DE_oas1b.txt", digits=3, method="separate", adjust="BH")
