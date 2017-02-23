@@ -14,7 +14,7 @@ http://128.208.120.5/oas1b/ttest.html
 
 library(dplyr)
 
-# display my etire session info
+# display my entire session info
 sessionInfo()
 
 # load qpcr data
@@ -30,6 +30,8 @@ qpcr_spleen <- filter(qpcr_data, Tissue=="Spleen")
 
 # Next filter by Oas1b status
 
+qpcr_spleen_FF <- filter(qpcr_spleen, Oas1b_status %in% c("Functional+Functional"))
+
 qpcr_spleen_NF_FN_NN <- filter(qpcr_spleen, Oas1b_status %in% c("Null+Functional","Functional+Null", "Null+Null"))
 
 # Pool heterozgous data
@@ -41,6 +43,13 @@ qpcr_spleen_NF_FN <- filter(qpcr_spleen, Oas1b_status %in% c("Null+Functional","
 qpcr_spleen_NN <- filter(qpcr_spleen, Oas1b_status %in% c("Null+Null"))
 
 qpcr_spleen_NF_FN_NN <- filter(qpcr_spleen, Oas1b_status %in% c("Null+Functional","Functional+Null", "Null+Null"))
+
+# perform student t-test on viral spleen data
+
+t.test(qpcr_spleen_FF$fc.mean,qpcr_spleen_NN$fc.mean)
+
+#They do appear significant but this in fairly under powered lets look at the heterozygous cc lines
+
 
 # perform student t-test on viral spleen data
 
@@ -94,6 +103,8 @@ qpcr_brain <- filter(qpcr_data, Tissue=="Brain")
 
 # Next filter by Oas1b status
 
+qpcr_brain_FF <- filter(qpcr_brain, Oas1b_status %in% c("Functional+Functional"))
+
 
 qpcr_brain_NF_FN <- filter(qpcr_brain, Oas1b_status %in% c("Null+Functional","Functional+Null"))
 
@@ -104,6 +115,14 @@ qpcr_brain_NN <- filter(qpcr_brain, Oas1b_status %in% c("Null+Null"))
 # Hetero
 
 qpcr_brain_NF_FN_NN <- filter(qpcr_brain, Oas1b_status %in% c("Null+Functional","Functional+Null", "Null+Null"))
+
+# perform student t-test on viral brain data 
+
+t.test(qpcr_brain_FF$fc.mean,qpcr_brain_NN$fc.mean)
+
+#They do appear significant but this in fairly under powered lets lookat the heterozygous cc lines
+
+
 
 # perform student t-test on viral brain data 
 
