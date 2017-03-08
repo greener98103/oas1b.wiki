@@ -17,7 +17,9 @@ An increased interval QTL peak can be found here:
 
 https://github.com/greener98103/oas1b/blob/master/d12_weight_Gale_chrom5_increased_interval.pdf 
 
-The results for the QTL scan for D12 weight change percentage (relative to D0), for all autosomal markers. This includes all values from the DOQTL package returns, most relevant are columns: marker, chromosome, position.B38_Mb, lod, p
+The results for the QTL scan for D12 weight change percentage (relative to D0), for all autosomal markers are in the link below. This includes all values from the DOQTL package returns, most relevant are columns: marker, chromosome, position.B38_Mb, lod, and p
+
+https://raw.githubusercontent.com/greener98103/oas1b/master/results.csv
 
 An adjusted p-value for each marker was not included because permutation test was used to determine statistical significance of the LOD scores. The LOD score threshold for significance at p=0.05 is 6.75, and for p=0.1 is 6.31. 
 
