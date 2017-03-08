@@ -4,7 +4,7 @@ To determine Oas1b status, founder genotype probabilities were obtained for the 
 The complete list can be found here:
 https://github.com/greener98103/oas1b/blob/master/oas1b_dam_sire_v2_status.csv
 
-The attached updated phenotype file (D12 weight percentages below) includes the Oas1b status of each animal. The following columns are included:
+The updated phenotype file (D12 weight percentages below) includes the Oas1b status of each animal. The following columns are included:
 dam_null_prob = probability of Null allele from dam
 dam_p_prob = probability of PWK allele from dam
 dam_wc_prob = probability of WSB or Cast  allele from dam
