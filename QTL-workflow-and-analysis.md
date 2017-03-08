@@ -17,3 +17,9 @@ An increased interval QTL peak can be found here:
 
 https://github.com/greener98103/oas1b/blob/master/d12_weight_Gale_chrom5_increased_interval.pdf 
 
+The results for the QTL scan for D12 weight change percentage (relative to D0), for all autosomal markers. This includes all values from the DOQTL package returns, most relevant are columns: marker, chromosome, position.B38_Mb, lod, p
+
+An adjusted p-value for each marker was not included because permutation test was used to determine statistical significance of the LOD scores. The LOD score threshold for significance at p=0.05 is 6.75, and for p=0.1 is 6.31. 
+
+The significant peak on chromosome 5 has a LOD of 7.96 and the Bayes Credible Interval is: Chr5: 119.9Mb-122.9Mb
+
