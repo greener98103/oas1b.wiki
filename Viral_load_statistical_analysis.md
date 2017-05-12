@@ -6,7 +6,7 @@
 ---
 
 The data report below outlines the statistical tests of significance with viral load data from the heterozygous CC lines (F/N + N/F) and the null lines (N/N). Executed code can be found here:
-http://128.208.120.5/oas1b/ttest.html
+http://128.208.120.5/oas1b/ttests.html
 
 ```{r}
 
